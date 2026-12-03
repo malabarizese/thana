@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Thana Homewear · Cortinas sob medida</title>
+<meta name="description" content="Cortinas sob medida, decoração sob encomenda e design de interiores com a estilista Thana.">
+<meta property="og:title" content="Thana Homewear · Cortinas sob medida">
+<meta property="og:description" content="Cortinas sob medida, costuradas por quem veste gente há 20 anos.">
+<meta property="og:image" content="img/femea-1.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:#F4F1EC;color:#3E342D;font-family:Manrope,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#4A3C33}a:hover{color:#2B221C}
+img{display:block;max-width:100%}
+h1,h2,h3,p{text-wrap:pretty}h1,h2{text-wrap:balance}
+.serif{font-family:Italiana,serif;font-weight:400;color:#2B221C}
+.wrap{max-width:1280px;margin:0 auto;padding-left:24px;padding-right:24px}
+.skip{position:absolute;left:-999px;top:8px;background:#4A3C33;color:#F4F1EC;padding:12px 16px;border-radius:8px;z-index:50}
+.skip:focus{left:8px}
+
+/* nav fixa */
+.nav{position:fixed;top:16px;left:0;right:0;z-index:20;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
+.nav-in{pointer-events:auto;display:flex;align-items:center;gap:32px;padding:8px 8px 8px 24px;background:rgba(244,241,236,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(74,60,51,.14);border-radius:999px}
+.brand{text-decoration:none;display:flex;align-items:baseline;gap:8px;color:#3E342D}
+.brand b{font-family:Italiana,serif;font-weight:400;font-size:24px;letter-spacing:.12em}
+.brand span{font-size:12px;letter-spacing:.3em;font-weight:600}
+.links{display:flex;gap:24px;font-size:14px;font-weight:500}.links a{text-decoration:none}
+
+.btn{display:inline-flex;align-items:center;gap:12px;background:#4A3C33;color:#F4F1EC !important;text-decoration:none;font-size:16px;font-weight:600;padding:16px 24px;border-radius:999px;transition:transform .3s cubic-bezier(.22,1,.36,1),background-color .3s cubic-bezier(.22,1,.36,1)}
+.btn:hover{background:#2B221C;transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.btn.sm{font-size:14px;padding:12px 20px;white-space:nowrap}
+a:focus-visible,summary:focus-visible{outline:2px solid #B07D52;outline-offset:3px}
+
+/* hero */
+.hero{padding-top:136px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:64px;align-items:center}
+.hero-txt{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.eyebrow{margin:0;font-size:12px;letter-spacing:.24em;font-weight:600;text-transform:uppercase;color:#8A6A4F}
+.hero h1{margin:0;max-width:680px;font-size:60px;line-height:1.05}
+.lead{margin:0;max-width:560px;font-size:18px;line-height:28px;color:#5A4C42}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:24px;padding-top:8px}
+.actions .link{font-size:16px;font-weight:600;text-underline-offset:6px}
+.proof{margin:0;padding-top:16px;font-size:14px;color:#6E5E52}
+.hero-img{flex:1 1 420px;min-width:0;display:flex;gap:16px;align-items:flex-end}
+.hero-img img{min-width:0;object-fit:cover;border-radius:16px}
+.hero-img img:first-child{flex:3 1 0;height:520px}
+.hero-img img:last-child{flex:1.4 1 0;height:360px}
+
+section h2{margin:0;max-width:680px;font-size:48px;line-height:1.1}
+.band{background:#E9E2D8;padding:96px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:48px}
+.card{background:#F4F1EC;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:12px}
+.card .n{margin:0;font-family:Italiana,serif;font-size:30px;color:#8A6A4F}
+.card h3{margin:0;font-size:20px;line-height:28px;font-weight:600}
+.card p:last-child,.muted{margin:0;font-size:16px;line-height:24px;color:#5A4C42}
+
+.tagline{padding:128px 24px;display:flex;justify-content:center}
+.tagline p{margin:0;max-width:880px;text-align:center;font-size:60px;line-height:1.1}
+.tagline .w{opacity:.28;transition:opacity .7s cubic-bezier(.22,1,.36,1)}
+.tagline .w.on{opacity:1}
+
+.mhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+.mhead p{max-width:420px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.grid figure{margin:0;display:flex;flex-direction:column;gap:12px}
+.grid .ph{overflow:hidden;border-radius:12px;height:340px}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.grid figure:hover img{transform:scale(1.03)}
+.grid figcaption{font-size:14px;font-weight:600;letter-spacing:.04em}
+
+.about{background:#464F63;color:#EFE7DD;padding:96px 0}
+.split{display:flex;flex-wrap:wrap;gap:64px;align-items:center}
+.about img{flex:1 1 360px;min-width:0;max-width:520px;height:560px;object-fit:cover;border-radius:16px}
+.col{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.about h2{color:#E2B98F}
+.about p{margin:0;font-size:18px;line-height:28px}
+
+.steps{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:32px}
+.steps li{display:flex;gap:24px}
+.steps .k{font-family:Italiana,serif;font-size:36px;line-height:40px;color:#8A6A4F;min-width:48px}
+.steps h3{margin:0 0 8px;font-size:20px;line-height:28px;font-weight:600}
+.side-img{flex:1 1 420px;min-width:0;height:480px;object-fit:cover;border-radius:16px}
+
+.faq{max-width:880px;margin:0 auto;padding:0 24px}
+.faq-list{display:flex;flex-direction:column;gap:12px;margin-top:40px}
+details{background:#F4F1EC;border-radius:12px;padding:0 24px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0;font-size:18px;line-height:28px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{margin:0;padding-bottom:24px;font-size:16px;line-height:24px;color:#5A4C42}
+
+.cta h2{font-size:60px;line-height:1.05}
+.cta img{flex:1 1 380px;min-width:0;height:520px;object-fit:cover;object-position:center top;border-radius:16px}
+
+footer{background:#C7B9A6;padding:48px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+footer img{height:88px;width:auto}
+footer nav{display:flex;flex-wrap:wrap;gap:24px;font-size:14px;font-weight:600}
+
+/* tesoura */
+.cut{position:fixed;top:0;bottom:0;right:12px;width:56px;z-index:15;pointer-events:none}
+.cut-line{position:absolute;left:50%;top:0;width:0;height:100%;border-left:1.5px dashed #8A6A4F;transform-origin:top;transform:scaleY(0);opacity:.7}
+.scissors{position:absolute;left:0;top:0;width:56px;will-change:transform}
+.scissors svg{display:block;width:56px;height:auto;filter:drop-shadow(0 2px 3px rgba(43,34,28,.18))}
+.blade-a,.blade-b{transform-box:view-box;transform-origin:55px 30px}
+
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:760px){
+  .links{display:none}
+  .nav-in{gap:16px;padding-left:20px}
+  .hero{padding-top:104px;padding-bottom:64px;gap:32px}
+  .hero-txt{gap:16px}
+  .hero h1{font-size:36px;line-height:1.1}
+  .lead{font-size:16px;line-height:24px}
+  .actions{gap:16px;padding-top:0}
+  .proof{padding-top:0}
+  .hero-img img:first-child{height:380px}
+  .hero-img img:last-child{height:260px}
+  section h2,.cta h2{font-size:36px}
+  .tagline{padding:96px 32px}
+  .tagline p{font-size:36px}
+  .band,.about{padding:64px 0}
+  .about img{height:440px}
+  .side-img,.cta img{height:400px}
+  .cut{right:2px;width:36px}
+  .scissors,.scissors svg{width:36px}
+  .wrap{padding-right:40px}
+  .brand b{font-size:20px}.brand span{font-size:10px;letter-spacing:.2em}
+  .nav-in{padding-left:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal,.tagline .w{opacity:1;transform:none;transition:none}
+  .btn,.grid img{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="nav">
+  <nav class="nav-in" aria-label="Principal">
+    <a class="brand" href="#topo"><b>THANA</b><span>HOMEWEAR</span></a>
+    <div class="links">
+      <a href="#modelos">Modelos</a>
+      <a href="#quem-sou">Quem sou</a>
+      <a href="#como-funciona">Como funciona</a>
+    </div>
+    <a class="btn sm wa" href="#" target="_blank" rel="noopener">Agendar horário</a>
+  </nav>
+</div>
+
+<div class="cut" aria-hidden="true">
+  <div class="cut-line"></div>
+  <div class="scissors">
+    <svg viewBox="0 0 60 120" fill="none">
+      <g transform="rotate(90 30 60) translate(-30 30)">
+        <g class="blade-a">
+          <path d="M53 26.5 C74 24.5 98 25.5 117 30 C98 31.5 74 33 53 33 Z" fill="#E9E2D8" stroke="#4A3C33" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M53 33 C46 36 40 39.5 33.5 43" stroke="#4A3C33" stroke-width="1.6" stroke-linecap="round"/>
+          <ellipse cx="23" cy="47" rx="11" ry="7.5" transform="rotate(-18 23 47)" fill="#F4F1EC" stroke="#4A3C33" stroke-width="1.6"/>
+        </g>
+        <g class="blade-b">
+          <path d="M53 33.5 C74 35.5 98 34.5 117 30 C98 28.5 74 27 53 27 Z" fill="#E9E2D8" stroke="#4A3C33" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M53 27 C46 24 40 20.5 33.5 17" stroke="#4A3C33" stroke-width="1.6" stroke-linecap="round"/>
+          <ellipse cx="23" cy="13" rx="11" ry="7.5" transform="rotate(18 23 13)" fill="#F4F1EC" stroke="#4A3C33" stroke-width="1.6"/>
+        </g>
+        <circle cx="55" cy="30" r="2.2" fill="#B07D52" stroke="#4A3C33" stroke-width="1"/>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<main id="conteudo">
+  <section id="topo" class="wrap hero">
+    <div class="hero-txt">
+      <p class="eyebrow">Cortinas sob medida · Decoração · Design de interiores</p>
+      <h1 class="serif">Cortinas sob medida, costuradas por quem veste gente há 20 anos</h1>
+      <p class="lead">Sou a Thana, estilista e designer de interiores. Você me conta como é o ambiente, escolhemos juntos o tecido e o tipo de prega, e eu costuro a cortina para a medida da sua janela.</p>
+      <div class="actions">
+        <a class="btn wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .8a4 4 0 0 1-1.7-1.7l.8-1-1-2z"/></svg>Marcar horário no WhatsApp</a>
+        <a class="link" href="#modelos">Ver modelos</a>
+      </div>
+      <p class="proof">20 anos no mercado da moda · Design de interiores pela EBAC</p>
+    </div>
+    <div class="hero-img">
+      <img src="img/femea-1.webp" alt="Sala com cortina de prega fêmea em tecido leve, janela aberta para o jardim">
+      <img src="img/tailandes-detalhe.webp" alt="Detalhe de cortina com barrado em tecido tailandês">
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="oferta">
+    <div class="wrap reveal">
+      <h2 id="oferta" class="serif">O que eu faço pela sua casa</h2>
+      <div class="cards">
+        <article class="card"><p class="n">01</p><h3>Cortinas sob medida</h3><p>Prega macho, fêmea, americana, wave, franzida ou com alças de tecido. Blackout e cortina dupla. Também para pé direito alto e janela triangular.</p></article>
+        <article class="card"><p class="n">02</p><h3>Decoração sob encomenda</h3><p>Peças feitas por encomenda e pensadas junto com a cortina, para o ambiente inteiro conversar.</p></article>
+        <article class="card"><p class="n">03</p><h3>Design de interiores</h3><p>Ajudo a levar o seu estilo pessoal para a decoração do ambiente. É o olhar de estilista aplicado à casa.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tagline" aria-label="Frase da marca">
+    <p class="serif" id="frase">Ao vestir uma casa com amor, cria-se um lar de memórias.</p>
+  </section>
+
+  <section id="modelos" class="wrap reveal" aria-labelledby="modelos-t" style="padding-bottom:96px">
+    <div class="mhead">
+      <h2 id="modelos-t" class="serif">Cortinas que já saíram do ateliê</h2>
+      <p class="muted">Também faço cortina dupla com prega borboleta, cortina de porta estilo japonesa e persianas rolo e vertical.</p>
+    </div>
+    <div class="grid">
+      <figure><div class="ph"><img loading="lazy" src="img/femea-2.webp" alt="Sala com sofá e cortina de prega fêmea filtrando a luz"></div><figcaption>Prega fêmea</figcaption></figure>
+      <figure><div class="ph"><img loading="lazy" src="img/macho-1.webp" alt="Varanda envidraçada com cortina de prega macho em linho cru"></div><figcaption>Prega macho</figcaption></figure>
+      <figure><div class="ph"><img loading="lazy" src="img/wave-1.webp" alt="Cortina de prega wave contornando os cantos de uma varanda"></div><figcaption>Prega wave</figcaption></figure>
+      <figure><div class="ph"><img loading="lazy" src="img/pedireito-2.webp" alt="Cortina longa em vão de escada com pé direito alto"></div><figcaption>Pé direito alto</figcaption></figure>
+      <figure><div class="ph"><img loading="lazy" src="img/triangular-1.webp" alt="Quarto no sótão com cortina franzida em janela triangular"></div><figcaption>Janela triangular</figcaption></figure>
+      <figure><div class="ph"><img loading="lazy" src="img/alcas-2.webp" alt="Quarto com cortinas de alças de tecido presas nas laterais"></div><figcaption>Alças de tecido</figcaption></figure>
+      <figure><div class="ph"><img loading="lazy" src="img/americana.webp" alt="Cortina de prega americana em tecido encorpado"></div><figcaption>Prega americana</figcaption></figure>
+      <figure><div class="ph"><img loading="lazy" src="img/tailandes-quarto.webp" alt="Quarto com cortina de barrado estampado em tecido tailandês"></div><figcaption>Barrado em tecido tailandês</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="quem-sou" class="about" aria-labelledby="quem-t">
+    <div class="wrap split reveal">
+      <img loading="lazy" src="img/thana-retrato-pb.webp" alt="Retrato em preto e branco da Thana segurando uma revista de design">
+      <div class="col">
+        <h2 id="quem-t" class="serif">Quem sou</h2>
+        <p>Venho de uma família de mulheres habilidosas. Comecei na costura fazendo pequenos reparos para amigas e amigos, me formei estilista e estou há 20 anos no mercado da moda.</p>
+        <p>Na pandemia, me desafiaram a consertar algo maior e eu fiz uma cortina. Foi assim que comecei a vestir a casa de amigos, que viraram clientes, e de clientes, que viraram amigos.</p>
+        <p>Depois me especializei em design de interiores pela EBAC. Hoje visto casas com o mesmo cuidado com que sempre vesti pessoas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona" class="wrap split reveal" aria-labelledby="como-t" style="padding-top:96px;padding-bottom:96px">
+    <div class="col" style="gap:40px">
+      <h2 id="como-t" class="serif">Como funciona</h2>
+      <ol class="steps">
+        <li><span class="k">1</span><div><h3>Me chama no WhatsApp</h3><p class="muted">Conte qual é o ambiente, mande fotos das janelas e escolha um horário.</p></div></li>
+        <li><span class="k">2</span><div><h3>Medida, tecido e prega</h3><p class="muted">Medimos as janelas e escolhemos juntos o tecido e o modelo que combinam com o espaço e com você.</p></div></li>
+        <li><span class="k">3</span><div><h3>Costura sob medida</h3><p class="muted">Eu costuro cada cortina na medida da sua janela e combino a entrega com você.</p></div></li>
+      </ol>
+    </div>
+    <img class="side-img" loading="lazy" src="img/thana-atelie.webp" alt="Mãos da Thana folheando um mostruário de tecidos na mesa de trabalho">
+  </section>
+
+  <section class="band" aria-labelledby="faq-t">
+    <div class="faq reveal">
+      <h2 id="faq-t" class="serif">Perguntas frequentes</h2>
+      <div class="faq-list">
+        <details><summary>Que tipos de cortina você faz?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A3C33" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Prega simples, macho, fêmea, americana, wave e franzida, cortina com alças de tecido, blackout, cortina dupla com blackout e prega borboleta na frente e cortina de porta estilo japonesa. Também trabalho com persiana rolo e vertical.</p></details>
+        <details><summary>Faz cortina para pé direito alto ou janela fora do padrão?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A3C33" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Faço. Já costurei cortina para vão de escada com pé direito alto, janela triangular de sótão e varandas com cantos, como você vê nas fotos acima.</p></details>
+        <details><summary>Tem opção que escureça o quarto?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A3C33" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Tem. O blackout pode ser usado sozinho ou numa cortina dupla, com um tecido mais leve na frente para o dia.</p></details>
+        <details><summary>Quanto custa uma cortina sob medida?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A3C33" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Depende da medida da janela, do tecido e do modelo de prega. Mande fotos e as medidas aproximadas no WhatsApp que eu preparo o seu orçamento.</p></details>
+        <details><summary>Você faz só cortina?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A3C33" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Não. Também faço decoração sob encomenda e atendo como designer de interiores, ajudando a levar o seu estilo para o ambiente.</p></details>
+        <details><summary>Em quais cidades você atende?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A3C33" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>[CIDADES ATENDIDAS]</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap split cta reveal" aria-labelledby="cta-t" style="padding-top:96px;padding-bottom:96px">
+    <div class="col">
+      <h2 id="cta-t" class="serif">Vamos vestir a sua casa?</h2>
+      <p class="lead">Me mande uma mensagem com fotos do ambiente e escolha o melhor horário para conversarmos.</p>
+      <div><a class="btn wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .8a4 4 0 0 1-1.7-1.7l.8-1-1-2z"/></svg>Marcar horário no WhatsApp</a></div>
+    </div>
+    <img loading="lazy" src="img/thana-retrato.webp" alt="Thana sorrindo com mostruários de tecido no colo">
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.webp" alt="Thana Homewear">
+    <nav aria-label="Redes">
+      <a href="https://www.instagram.com/thana_homewear/" target="_blank" rel="noopener">Instagram @thana_homewear</a>
+      <a href="https://linktr.ee/thanagiuliana" target="_blank" rel="noopener">Todos os links</a>
+      <a class="wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+// Número do WhatsApp com DDI e DDD, só dígitos (ex.: 5511999999999)
+const WHATSAPP = '';
+const MSG = 'Oi, Thana! Vim pela sua página e quero marcar um horário.';
+const waLink = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(MSG);
+document.querySelectorAll('a.wa').forEach(a => a.href = waLink);
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Frase: palavra por palavra
+const frase = document.getElementById('frase');
+frase.innerHTML = frase.textContent.split(' ').map(w => '<span class="w">' + w + '</span>').join(' ');
+const words = [...frase.querySelectorAll('.w')];
+
+// Reveal de seções
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => reduce ? el.classList.add('in') : io.observe(el));
+
+// Tesoura descendo pela direita
+const line = document.querySelector('.cut-line');
+const sc = document.querySelector('.scissors');
+const bA = document.querySelector('.blade-a');
+const bB = document.querySelector('.blade-b');
+let ticking = false;
+function frame() {
+  ticking = false;
+  const max = document.documentElement.scrollHeight - innerHeight;
+  const p = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
+  const top = 88, travel = innerHeight - top - sc.offsetHeight - 16;
+  const y = top + p * travel;
+  sc.style.transform = 'translateY(' + y + 'px)';
+  line.style.transform = 'scaleY(' + ((y + sc.offsetHeight * 0.75) / innerHeight) + ')';
+  const a = reduce ? 8 : 3 + 13 * Math.abs(Math.sin(scrollY / 55));
+  bA.style.transform = 'rotate(' + (-a) + 'deg)';
+  bB.style.transform = 'rotate(' + a + 'deg)';
+  // palavras da frase acendem ao cruzar 70% da tela
+  const trig = innerHeight * 0.7;
+  words.forEach(w => { if (reduce || w.getBoundingClientRect().top < trig) w.classList.add('on'); });
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+addEventListener('resize', frame);
+frame();
+</script>
+</body>
+</html>
